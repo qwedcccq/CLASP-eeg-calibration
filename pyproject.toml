@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clasp-eeg"
+version = "0.1.0"
+description = "Common-class-differential calibration for two-class EEG decoders"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "mne>=1.5",
+]
+
+[tool.setuptools.packages.find]
+include = ["clasp*"]
